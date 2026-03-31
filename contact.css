@@ -1,0 +1,43 @@
+body {
+  background: #e5f0f7;
+  font-family: "Poppins", sans-serif;
+}
+/* Navbar hover */
+.nav-link:hover {
+  color: #0a6c97 !important;
+}
+
+.contact-form {
+  background: #b2e3eb;
+  border-radius: 18px;
+  border: 1px solid #4094c9;
+}
+
+.contact-section h2 {
+  color: #1f3c88;
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #b9d3e5;
+}
+
+.form-control:focus {
+  border-color: #1f3c88;
+  box-shadow: 0 0 5px rgba(31, 60, 136, 0.3);
+}
+
+.btn-primary {
+  background: #1f3c88;
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-primary:hover {
+  background: #172e6d;
+}
+
+.footer {
+  background: #1f3c88;
+}

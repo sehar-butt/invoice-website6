@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Invoice 1 — Demo Business</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Your custom CSS (separate file) -->
+  <link rel="stylesheet" href="invoice2.css">
+</head>
+<body class="bg-light">
+  <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg" style="background-color:  rgb(221, 250, 250);">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">InvoiceBiz</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto fw-semibold">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="invoice1.html">Invoice 1</a></li>
+        <li class="nav-item"><a class="nav-link" href="invoice2.html">Invoice 2</a></li>
+         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <div class="container my-5">
+    <div class="invoice-sheet mx-auto shadow-sm">
+      <!-- TOP: Business header + Client box + Invoice title/date -->
+      <div class="row align-items-start gx-4 py-4 business-top">
+        <div class="col-md-6 d-flex align-items-start">
+          <div class="logo me-3">
+            <!-- simple circular logo placeholder -->
+            <div class="logo-mark">C</div>
+          </div>
+          <div>
+            <h3 class="business-name mb-1">Business Name</h3>
+            <p class="mb-1 business-desc">Demo Business Description</p>
+            <p class="mb-0 small text-muted">Demo Business Address</p>
+            <p class="mb-0 small text-muted">(+92) 123 456 7890</p>
+            <p class="mb-0 small text-muted">demo@business.com</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 text-md-end mt-4 mt-md-0">
+          <h1 class="invoice-title mb-1">INVOICE</h1>
+          <p class="mb-2 invoice-date">December 1, 2025</p>
+
+          <div class="client-box d-inline-block text-start">
+            <strong class="d-block">To :</strong>
+            <div class="client-name">Client Name (Demo)</div>
+            <div class="client-address small text-muted">Client Address (Demo)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Items table header (purple bar) -->
+      <div class="table-responsive px-3">
+        <table class="table items-table mb-0">
+          <thead>
+            <tr>
+              <th class="desc-col">Items Description</th>
+              <th class="text-end">Unit Price</th>
+              <th class="text-end">Qnt</th>
+              <th class="text-end">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="item-row">
+              <td class="desc-col">
+                <div class="item-title">Item Name 1</div>
+                <div class="item-note small text-muted">Short demo description for item 1</div>
+              </td>
+              <td class="text-end"> 1</td>
+              <td class="text-end">$200</td>
+              <td class="text-end">$200</td>
+            </tr>
+
+            <tr class="item-row">
+              <td class="desc-col">
+                <div class="item-title">Item Name 2</div>
+                <div class="item-note small text-muted">Short demo description for item 2</div>
+              </td>
+              <td class="text-end">3</td>
+              <td class="text-end">$50</td>
+              <td class="text-end">$150</td>
+            </tr>
+
+            <tr class="item-row">
+              <td class="desc-col">
+                <div class="item-title">Item Name 3</div>
+                <div class="item-note small text-muted">Short demo description for item 3</div>
+              </td>
+              <td class="text-end">2</td>
+              <td class="text-end">$90</td>
+              <td class="text-end">$180</td>
+            </tr>
+
+            <tr class="item-row">
+              <td class="desc-col">
+                <div class="item-title">Item Name 4</div>
+                <div class="item-note small text-muted">Short demo description for item 4</div>
+              </td>
+              <td class="text-end">1</td>
+              <td class="text-end">$140</td>
+              <td class="text-end">$140</td>
+            </tr>
+             <tr class="item-row">
+              <td class="desc-col">
+                <div class="item-title">Item Name 5</div>
+                <div class="item-note small text-muted">Short demo description for item 3</div>
+              </td>
+              <td class="text-end">2</td>
+              <td class="text-end">$60</td>
+              <td class="text-end">$120</td>
+            </tr>
+
+            <tr class="item-row">
+              <td class="desc-col">
+                <div class="item-title">Item Name 6</div>
+                <div class="item-note small text-muted">Short demo description for item 4</div>
+              </td>
+              <td class="text-end">4</td>
+              <td class="text-end">$25</td>
+              <td class="text-end">$100</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Totals and notes area -->
+      <div class="row gx-4 py-4 align-items-start">
+        <div class="col-md-7">
+          <div class="notes">
+            <strong>Note:</strong>
+            <p class="small mb-0">Thank you for your business. Payment is due within 7 days. Please contact us for any questions regarding this invoice.</p>
+          </div>
+        </div>
+
+        <div class="col-md-5">
+          <div class="totals-box p-3">
+            <div class="d-flex justify-content-between mb-2">
+              <div>SUBTOTAL :</div>
+              <div class="text-end">$ 18.00</div>
+            </div>
+            <div class="d-flex justify-content-between mb-2">
+              <div>Tax VAT 15% :</div>
+              <div class="text-end">$ 25.00</div>
+            </div>
+            <div class="d-flex justify-content-between mb-3">
+              <div>DISCOUNT 5% :</div>
+              <div class="text-end">$ 14.00</div>
+            </div>
+
+            <div class="total-due d-flex justify-content-between align-items-center">
+              <div class="total-label">TOTAL DUE</div>
+              <div class="total-value">$ 192.00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thank you line -->
+      <div class="px-3 pb-3">
+        <p class="mb-2 thank-you">Thank you for your Business</p>
+        <hr>
+      </div>
+
+      <!-- Footer with 3 columns -->
+      <div class="row gx-4 pb-4 footer-area text-muted small px-3">
+        <div class="col-md-4 mb-3 mb-md-0">
+          <strong>Questions?</strong>
+          <div>Email: demo@business.com</div>
+          <div>Call us: (+92) 123 456 789</div>
+        </div>
+        <div class="col-md-4 mb-3 mb-md-0">
+          <strong>Payment Info :</strong>
+          <div>Account : 1234 567 890</div>
+          <div>A/C Name : Demo Business</div>
+          <div>Bank Detail : Bank Demo</div>
+        </div>
+        <div class="col-md-4">
+          <strong>Terms & Conditions / Note :</strong>
+          <div>Payment due within agreed terms. Late fees may apply to overdue invoices.</div>
+        </div>
+      </div>
+
+    </div> <!-- invoice-sheet -->
+  </div> <!-- container -->
+
+  <!-- Bootstrap JS (optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

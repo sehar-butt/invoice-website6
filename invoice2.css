@@ -1,0 +1,196 @@
+/* COLORS (as client requested) */
+:root{
+  --purple: #5b3cc4;        /* primary purple */
+  --light-grey: #F3F2FF;    /* table border / subtle bg */
+  --white: #ffffff;
+  --azure: #007fff;         /* optional if needed later */
+  --sheet-bg: #ffffff;
+}
+
+/* page */
+body{
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-color: #e6e8f5; /* soft background to mimic paper shadow */
+  color: #222;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* Navbar hover */
+.nav-link:hover {
+  color: #0a6c97 !important;
+}
+
+/* Invoice sheet */
+.invoice-sheet{
+    background: var(--sheet-bg);
+    border-radius: 6px;
+    overflow: hidden;
+    max-width: 900px;      /* Tumhari sheet */
+    margin: 40px auto;
+    padding: 40px 50px;    /* YEH SABSE ZARORI HAI */
+}
+
+
+/* business top */
+.business-top .logo-mark{
+  width:64px;
+  height:64px;
+  border-radius:50%;
+  background: var(--purple);
+  color: var(--white);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+  font-size:24px;
+}
+
+.business-name{
+  color: var(--purple);
+  font-weight:700;
+  margin-bottom: 0;
+}
+
+.business-desc{
+  color: #444;
+  margin-bottom: 6px;
+}
+
+/* invoice title/date */
+.invoice-title{
+  color: var(--purple);
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 0.2rem;
+  font-size: 1.4rem;
+}
+.invoice-date{
+  color: #666;
+  margin-bottom: 0.8rem;
+}
+
+/* client box */
+.client-box{
+  background: transparent;
+  border-left: 4px solid transparent;
+  padding-left: 0.5rem;
+  display: inline-block;
+  min-width: 200px;
+}
+
+/* items table */
+.items-table thead th{
+  background: var(--purple);
+  color: var(--white);
+  border: none;
+  vertical-align: middle;
+  padding: 12px 16px;
+  font-weight:600;
+}
+.items-table{
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  margin-bottom: 0;
+}
+.items-table tbody tr{
+  border-bottom: 1px solid var(--light-grey);
+}
+.items-table tbody td{
+  background: var(--white);
+  padding: 18px 16px;
+  vertical-align: middle;
+  border: none;
+}
+
+.items-table tbody tr.item-row td{
+  border-bottom: 1px solid #9c9ea1;
+}
+.items-table tbody tr.item-row:last-child{
+  border-bottom: none;
+}
+/* description column styling */
+.desc-col{
+  width: 55%;
+  text-align: left;
+}
+
+.item-title{
+  font-weight:600;
+  color: #222;
+}
+.item-note{
+  margin-top: 6px;
+}
+
+/* totals box */
+.totals-box{
+  background: transparent;
+  border-radius: 4px;
+}
+.totals-box .total-due{
+  margin-top: 8px;
+  padding: 14px;
+  background: var(--purple);
+  color: var(--white);
+  border-radius: 4px;
+}
+.totals-box .total-label{
+  font-weight:700;
+  font-size:0.9rem;
+}
+.totals-box .total-value{
+  font-weight:700;
+  font-size:1.05rem;
+}
+
+/* notes */
+.notes{
+  padding: 8px 12px;
+  color: #444;
+}
+
+/* thank you */
+.thank-you{
+  color: var(--purple);
+  font-weight:700;
+  margin-left: 12px;
+}
+
+/* footer */
+.footer-area{
+  border-top: 1px solid var(--light-grey);
+  padding-top: 18px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767.98px){
+  .invoice-title{
+    font-size: 1.2rem;
+  }
+  .desc-col{
+    width: 100%;
+  }
+  .items-table thead th{
+    font-size: 0.9rem;
+    padding: 10px 8px;
+  }
+  .items-table tbody td{
+    padding: 12px 8px;
+  }
+  .client-box{
+    display:block;
+    text-align:left !important;
+    margin-top: 10px;
+  }
+  .business-top .col-md-6:first-child{
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* print-friendly (optional) */
+@media print{
+  body{ background: white; }
+  .invoice-sheet{ box-shadow:none; border: none; }
+  .thank-you, .footer-area{ color: #000; }
+}

@@ -1,0 +1,34 @@
+
+.hero {
+  height: 100vh;
+  background: url("invoice\ background.jpg")
+    no-repeat center center/cover;
+}
+
+.custom-btn {
+  background-color: #103036;
+  color: white;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.custom-btn:hover {
+  background-color: #14515c;
+  color: #fff;
+}
+
+/* Navbar hover */
+.nav-link:hover {
+  color: #0a6c97 !important;
+}
+
+/* Responsive heading */
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+}
